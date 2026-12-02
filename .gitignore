@@ -1,0 +1,6 @@
+# Compiled executable
+/file_manager
+
+# Object files
+*.o
+
